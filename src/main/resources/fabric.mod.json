@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "zombiejokeykiller",
+  "version": "${version}",
+  "name": "ZombieJokeyKiller",
+  "description": "",
+  "authors": [],
+  "contact": {
+    "repo": "https://github.com/user/ZombieJokeyKiller"
+  },
+  "license": "MIT",
+  "icon": "assets/zombiejokeykiller/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "client": [
+    ],
+    "main": [
+      "kr.haruserver.zombiejokeykiller.ZombieJokeyKiller"
+    ]
+  },
+  "mixins": [
+    "zombiejokeykiller.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
